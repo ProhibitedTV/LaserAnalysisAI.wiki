@@ -30,6 +30,8 @@ Go to **Run**, review quality warnings and estimate the work, then run the analy
 
 After inspection, **Mark review complete**, then explicitly **Unblind and compare**. Review the matched-control statistics and caveats. An OCR fragment is a detector output, not decoded language.
 
+In development source using `paired-capture-v2`, one laser video and one comparison video remain descriptive; extra frames are not independent repeats. Inferential results require at least five truthfully declared independent matched pairs and a justified exchangeable design. Five is a minimum p-value-resolution rule, not a power guarantee. Missing controls/designs show **not tested**, and too few pairs show **insufficient independent samples**. Existing native v0.8.2 downloads retain the older method. Read [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results) before interpreting significance.
+
 ## 5. Share only if you choose
 
 Use **Export** for a blinded review bundle or a more complete report. Check that it contains no personal or restricted information before distributing. LaserLab is local-first and does not automatically upload your recordings.

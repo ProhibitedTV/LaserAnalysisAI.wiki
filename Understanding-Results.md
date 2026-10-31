@@ -2,6 +2,8 @@
 
 LaserLab uses image processing to detect and quantify structure. A detection is **not** by itself proof of a message, a language, or an unusual origin.
 
+**Version boundary:** development source using `paired-capture-v2` separates generated probes from empirical controls and tests independent capture pairs. Existing native v0.8.2 downloads retain the older frame-level method. Do not interpret their frame counts, candidate q-values, or within-video persistence as independent evidence. See the [method and saved-run migration notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/statistical_inference.md).
+
 ## Why review is blinded
 
 During **Review**, source labels are concealed so the reviewer can inspect candidate patterns without knowing whether an image came from the laser or control footage. Notes are associated with blind IDs. After review is marked complete, the explicit **Unblind and compare** step reveals attribution and computes matched-control comparisons.
@@ -12,13 +14,18 @@ This sequence helps reduce confirmation bias. It does not remove all experimenta
 
 | Level | Practical meaning |
 | --- | --- |
-| **No signal** | The measured laser features did not exceed the chosen control baseline. |
+| **Not tested** | No suitable declared empirical comparison or independent design was established. Exploratory, not a negative finding. |
+| **Insufficient independent samples** | Fewer than five declared independent matched capture pairs; extra frames do not increase independent replication. |
+| **No signal** | A supported capture-pair comparison did not clear the selected threshold. |
 | **Artifact** | Control behavior or processing better explains the apparent detection. |
 | **Anomaly** | Something scored unusually, but the controlled evidence is insufficient. |
-| **Above-control candidate** | Predefined score and statistical thresholds were exceeded compared with controls. |
-| **Repeatable candidate** | Above-control evidence also shows persistence or repeatability under the configured method. |
+| **Above-control candidate** | Whole-pair permutation and normalized score thresholds were exceeded under the declared exchangeability assumptions. |
 
-Even a repeatable candidate is only evidence about measured image features under this protocol. It is not independent proof of language, communication, consciousness, or origin. Additional independent experiments would be needed.
+Frame persistence is descriptive. It never produces **repeatable candidate** in the current source method or establishes replication across independent sessions. Even an above-control candidate is only a bounded measurement result, not proof of language, communication, consciousness, or origin.
+
+Generated rotations, shuffles, blanks and noise are synthetic null probes. Synthetic positives test calibration. Public demo clips, unrelated controls and sensor-noise recordings are separate diagnostics; none substitutes for empirical matched recordings. Candidate-level FDR and confidence intervals are not estimated for related frames and preprocessing variants, so candidate q-values remain unset.
+
+The current paired method requires exactly one laser capture and one declared matched control per independent pair, a justified exchangeable design, distinct source/frame hashes and at least five pairs. Five is a minimum p-value-resolution rule, not a power guarantee. Pair IDs and assumptions are researcher declarations; different hashes cannot prove independent acquisition. Unknown or unsupported designs remain descriptive.
 
 ## Why OCR sometimes prints text
 
@@ -27,6 +34,8 @@ Optical character recognition can generate plausible letters from noise, fringes
 ## What a null result means
 
 The current recordings, detector settings, and control baseline did not establish a difference. Null findings are useful; they do not disprove every possible explanation of a subjective observation.
+
+**Not tested** and **insufficient independent samples** are not null findings. The needed empirical comparison or independent replication was not established. Old reports remain preserved; regenerate a current-method view/export before sharing legacy results.
 
 ## Sharing results for review
 

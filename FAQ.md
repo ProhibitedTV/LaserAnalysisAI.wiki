@@ -18,6 +18,8 @@ It can suggest regions and optionally run OCR. The output may be ordinary visual
 ### Why do I need controls?
 Without meaningful matched controls, differences may reflect ordinary camera, surface, laser, or processing artifacts. A compelling-looking image alone is not a statistical comparison.
 
+Generated negatives do not supply recorded controls. In the development `paired-capture-v2` method, one laser video versus one control video remains descriptive: hundreds of frames are not hundreds of independent experiments. Missing controls/designs are **not tested**, and too few independently acquired declared pairs are **insufficient independent samples**, rather than a negative finding. Read [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results) for the current method and the older native v0.8.2 limitation.
+
 ### Why isn't Tesseract giving me text?
 Tesseract is optional and may not be installed. The non-OCR detectors still work. See [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 

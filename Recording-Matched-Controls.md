@@ -12,6 +12,8 @@ A control gives a baseline for deciding whether a feature could be explained by 
 
 A different phone, dark-room clip, or unrelated online laser video is not automatically a matched control. LaserLab's bundled fixtures are for testing the software, not evidence about your personal setup.
 
+Generated rotations, shuffles, blanks and synthetic calibration are not empirical controls either. Repeated frames or copies of a video do not establish independent repeats. The development `paired-capture-v2` method requires predeclared, independently acquired matched pairs and justified within-pair exchangeability before reporting inference. Use non-identifying pair IDs; leave assumptions unset when unknown. Analysis can still proceed descriptively. Five pairs is the minimum p-value-resolution rule, not a guarantee of adequate power or optical comparability. See the [technical method notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/statistical_inference.md).
+
 ## Common quality problems
 
 **Clipped or saturated beam:** white-hot pixels can create artificial edges. Reduce exposure safely or improve capture conditions; never increase exposure by observing the beam directly.
