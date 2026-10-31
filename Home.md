@@ -6,12 +6,12 @@ You do **not** need to be a programmer or trained researcher to try the desktop 
 
 ## Explore the wiki
 
-- **[Getting Started](Getting-Started)** — download, launch, and try the demo.
-- **[Recording Matched Controls](Recording-Matched-Controls)** — capture footage that makes a fair comparison possible.
-- **[Understanding Results](Understanding-Results)** — blinded review, evidence levels, and what a finding does *not* establish.
-- **[FAQ](FAQ)** — practical questions from new users.
-- **[Troubleshooting](Troubleshooting)** — common install, codec, and OCR problems.
-- **[Community and Privacy](Community-and-Privacy)** — share and collaborate responsibly.
+- **[Getting Started](/ProhibitedTV/LaserAnalysisAI/wiki/Getting-Started)** — download, launch, and try the demo.
+- **[Recording Matched Controls](/ProhibitedTV/LaserAnalysisAI/wiki/Recording-Matched-Controls)** — capture footage that makes a fair comparison possible.
+- **[Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results)** — blinded review, evidence levels, and what a finding does *not* establish.
+- **[FAQ](/ProhibitedTV/LaserAnalysisAI/wiki/FAQ)** — practical questions from new users.
+- **[Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting)** — common install, codec, and OCR problems.
+- **[Community and Privacy](/ProhibitedTV/LaserAnalysisAI/wiki/Community-and-Privacy)** — share and collaborate responsibly.
 
 ## Get the app
 
