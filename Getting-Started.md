@@ -42,6 +42,8 @@ Continue with [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Underst
 
 ## Upcoming onboarding preview
 
+For an optional voluntary check of the next packaged candidate, use the [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). Native and volunteer acceptance remain separate from source tests; existing v0.8.2 downloads do not contain the preview.
+
 The walkthrough, friendly recording labels, fresh demo folders, and **Try your own footage** action below are proposed in [PR #43](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/43). They are not merged or included in a new desktop release yet. Already-downloaded v0.8.2 files do not gain these controls automatically.
 
 You can learn the app without Python, an API key, a Veilbreak login, or specialized research training. Start with **Run bundled demo** to see what the controls do; then use **Analyze my footage** when you have recordings to examine. The app creates/opens a local experiment folder, then prompts you to pick footage.

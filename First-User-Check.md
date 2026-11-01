@@ -1,0 +1,30 @@
+# First-user field check
+
+This voluntary 5–10 minute check targets the **next packaged onboarding build** described in [PR #43](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/43). Existing public v0.8.2 downloads predate the walkthrough and practice banner. Use a maintainer-provided candidate identified by its build reference or file hash; record the version/platform from BUILD-INFO.json when provided and Help > About LaserLab. Source tests and screenshots do not prove that a shipped native build works.
+
+No Python installation, command prompt, account, API key or internet connection is needed for the bundled sample. Internet is needed only to obtain the app or open optional online guidance. Participation is optional; do not collect or submit new personal footage for this check.
+
+## Try the app
+
+1. Extract the entire candidate archive for your computer. Keep sample_media with the app. Open **LaserLab** (on Windows, **LaserLab.exe**, rather than LaserLabCLI.exe).
+2. Find **How it works**, close the walkthrough, and reopen it through **Help > First-time walkthrough**. Does the first screen make sense without reading GitHub?
+3. Choose **Run bundled demo** and wait for Review. Confirm the **Practice demo** notice. The public clips are practice fixtures, not a matched scientific experiment.
+4. Inspect a proposed shape and an OCR attempt, if available. OCR is a software guess, not proof of a message. Source roles should stay hidden until **Mark review complete** and an explicit **Unblind and compare** action.
+5. Choose **Try your own footage**, then cancel the folder dialog. The same demo should remain open. Try again and select a different, empty personal experiment folder. Only then should a recording picker appear; canceling it should add no recording.
+6. If you already have authorized recordings, choose **Laser recording** and add a file. Confirm the prompt for **Matched comparison (same setup)**. Unknown equipment details should stay unknown. One matched pair remains descriptive; more frames are not independent repeats. Review Pair Quality before interpreting a real comparison.
+7. Reopen the saved demo through **Open existing experiment** or **File > Open Recent**. Its practice label should return. Export a local review ZIP with source media unchecked. Confirm the practice warning in the report and ZIP README.txt. No upload should occur.
+8. Open **Help > System Check**. Missing optional Tesseract should be explained as unavailable. Try **Export Support Bundle** locally and review its contents before sharing. For launch, file or codec problems, use [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting) or **Help > Report a problem**. Reading guidance requires no GitHub account.
+
+## Tell us what confused you
+
+- What did you expect the app to do?
+- Which screen, label or step was confusing?
+- Did you practice with the demo or compare your own recordings?
+- What would have made the next step clearer?
+- Can you distinguish **not tested** from **no signal**? Not tested means the needed comparison/design was not established; no signal means a supported comparison did not clear its threshold. Neither settles a broader claim about origin or meaning.
+
+Record pass/fail, the exact step, expected behavior and actual behavior. If you choose to report a problem, use the [issue forms](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/new/choose), referencing #48 and the build identifier. Remove private filenames, paths, participant details, personal stories, keys and identifiers from screenshots/diagnostics. Never request or attach volunteers' personal recordings.
+
+## Acceptance boundaries
+
+Maintainers record Python/CI, headless packaging, native visual interaction and willing-volunteer results separately. A platform pass or volunteer result must describe work that actually occurred. Repeated demos, cancellations, failure recovery and preserved personal experiments need explicit checks. Keep #48 open until packaged field acceptance is complete; do not publish a release solely because source tests pass.

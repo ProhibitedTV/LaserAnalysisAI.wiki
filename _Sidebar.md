@@ -5,6 +5,7 @@
 - [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results)
 - [FAQ](/ProhibitedTV/LaserAnalysisAI/wiki/FAQ)
 - [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting)
+- [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check)
 - [Community and Privacy](/ProhibitedTV/LaserAnalysisAI/wiki/Community-and-Privacy)
 
 ### Get involved
