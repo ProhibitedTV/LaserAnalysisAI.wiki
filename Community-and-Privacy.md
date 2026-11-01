@@ -22,6 +22,8 @@ Do not use Issues for claims of proof without a reproducible protocol, raw data 
 
 Subjective experience notes must remain separately labeled context, not image-scoring evidence. This community does not provide substance-use instructions or unsafe experimental directions.
 
+Support bundles contain diagnostics and a recent application log, rather than experiment media. Automatic path redaction is not anonymity or a general sensitive-text detector. Inspect both files and remove private text before sharing; already shared exports do not change when the application is updated. See [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting) for the current redaction version and older-download boundary.
+
 ## Respectful inquiry
 
 Curiosity is welcome; unwarranted certainty, hostility, personal attacks, and stigmatizing participants are not. Explain what your experiment did test and what it did not. A null result still counts as progress.

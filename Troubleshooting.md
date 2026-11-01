@@ -21,6 +21,8 @@ Try a quick or baseline sampling profile and a modest frame cap. Wide and exhaus
 ## I have a problem to report
 On supported newer releases, **Help > System Check** and **Export Support Bundle** can generate sanitized diagnostics without source footage. Review even a sanitized bundle before sharing it. Never attach personal footage, full local paths, passwords, or tokens just to report a bug.
 
+The candidate in [PR #65](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/65), pending merge, records **filesystem-paths-v2** in diagnostics. It removes full recognized absolute paths and local file URIs, including spaces and private descendants of home/install folders, and re-sanitizes older log masks during export. Ambiguous unquoted paths may remove the rest of an error line. Main before that merge and existing native v0.8.2 downloads predate this correction; older shared ZIPs cannot be cleaned retroactively. Redaction is not anonymity: names or other sensitive free text can remain. Inspect both diagnostics.json and laserlab.log before sharing.
+
 Use the [bug report form](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/new/choose) with your OS, version, reproduction steps, expected result, and any safe error output.
 
 For deeper installation and protocol details, see [Researcher Workflow](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/researcher_workflow.md).
