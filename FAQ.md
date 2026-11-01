@@ -13,6 +13,11 @@ Existing native v0.8.2 downloads do not include these fixes. A live service chec
 ### How do I get a Veilbreak API key?
 **You do not need a key to use LaserLab's public Veilbreak catalog.** If you want one for Veilbreak's separate read-only REST API, choose **Help > Get optional Veilbreak API key** in LaserLab or visit [Veilbreak API Access](https://veilbreak.ai/api-access). Veilbreak asks for an email address; no account is required. Keys expire after 30 days, with one active key per email. LaserLab opens the official page but does not request, receive, or store the key. Never share a key in a bug report or Discord message.
 
+### Can I open public catalog references offline?
+Development source from [PR #62](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/62) has an optional cache under **Export > Show community data tools**. Saving defaults off. Enable it, then explicitly choose **Browse / refresh** while online to save limited public metadata. **Open saved** reads only the local copy and refuses expired data; it never fetches a replacement automatically. The picker shows retrieval and expiry times, and linking preserves the original retrieval time.
+
+Copies are usable for 24 hours and remain on disk until **Clear saved catalogs** is selected. Turning saving off stops normal cache use. Public titles and equipment labels can still disclose context; per-record license/attribution remains unverified. See the [snapshot boundaries](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/public_catalog_cache.md). Existing native v0.8.2 downloads do not include this feature, and it does not authorize contributing results to Veilbreak.
+
 ### Can I use a phone recording?
 Yes, if it decodes successfully and you can record comparable laser and control footage. A stable mount and fixed exposure/focus improve interpretability.
 
