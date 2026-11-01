@@ -14,7 +14,7 @@ This sequence helps reduce confirmation bias. It does not remove all experimenta
 
 | Level | Practical meaning |
 | --- | --- |
-| **Not tested** | No suitable declared empirical comparison or independent design was established. Exploratory, not a negative finding. |
+| **Not tested** | A suitable comparison, independent design or completed primary measurement was not established. Exploratory, not a negative finding. |
 | **Insufficient independent samples** | Fewer than five declared independent matched capture pairs; extra frames do not increase independent replication. |
 | **No signal** | A supported capture-pair comparison did not clear the selected threshold. |
 | **Artifact** | Control behavior or processing better explains the apparent detection. |
@@ -35,11 +35,15 @@ The development **optical-probes-v1** benchmark records responses on known-text 
 
 Optical character recognition can generate plausible letters from noise, fringes, and textures. Examine the crop and preprocessing method, compare with null controls, and repeat with newly recorded data. A readable string is not automatically meaningful.
 
+The candidate in [PR #64](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/64), pending merge, records **primary-metric-v1** for measurement completion. When OCR is the selected primary metric, unavailable engines, failed attempts, null output and missing audit states are **Unscored OCR**, not zero detections. Successful recognition returning empty text is a measured zero. If any empirical laser/matched observation has incomplete OCR, the paired test remains **not tested**, with no p-value; a successful subset of ROIs or processing variants is not selected afterward. This checks completion, not accuracy. Optional OCR does not block a different predeclared primary metric.
+
+In that candidate, older OCR reports are reassessed from saved attempt states in a separate versioned view. Original files stay intact, and missing states are not invented. Review current exports before sharing; already shared artifacts, current main before this merge, and existing native v0.8.2 downloads keep their original behavior. See the [candidate measurement eligibility and migration notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/1f5091253d1b30a3573f99c5445c66c37a4ee958/docs/statistical_inference.md#ocr-measurement-eligibility).
+
 ## What a null result means
 
 The current recordings, detector settings, and control baseline did not establish a difference. Null findings are useful; they do not disprove every possible explanation of a subjective observation.
 
-**Not tested** and **insufficient independent samples** are not null findings. The needed empirical comparison or independent replication was not established. Old reports remain preserved; regenerate a current-method view/export before sharing legacy results.
+**Not tested** and **insufficient independent samples** are not null findings. The needed measurements, empirical comparison or independent replication were not established. Old reports remain preserved; regenerate a current-method view/export before sharing legacy results.
 
 ## Sharing results for review
 
