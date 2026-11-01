@@ -39,5 +39,10 @@ Development source offers **Compare unblinded sessions** (`session-comparison-v1
 ### Can I share results publicly?
 Yes, when lawful and consensual, after carefully reviewing the bundle and any unblinded provenance. Do not post private recordings or identifying information as part of troubleshooting.
 
+### Can I save a smaller summary without recordings or private text?
+Development source from [PR #61](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/61) offers **Export > Show community data tools > Review local results exchange** after explicit unblinding. It previews a media-free JSON summary with the evidence level, settings, saved quality and limited setup fields. Recorded source hashes and one linked community reference ID default off; changing options requires a fresh review. Consent/privacy acknowledgement is required before saving to a new local file, and a changed experiment requires a new preview.
+
+This is a LaserLab draft format, not a Veilbreak submission or publication permission. No upload occurs. Omitting names does not guarantee anonymity; inspect settings and outcomes too. Existing native v0.8.2 downloads do not include this flow. Read the [mapping and privacy boundaries](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/research_exchange.md) before sharing.
+
 ### How can I help?
 Try a demo, describe a reproducible problem using an [issue template](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/new/choose), or discuss experiment design in [GitHub Discussions](https://github.com/ProhibitedTV/LaserAnalysisAI/discussions).
