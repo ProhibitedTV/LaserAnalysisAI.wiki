@@ -4,7 +4,11 @@
 Not for the native desktop download. There is no required cloud account, login, or automatic upload.
 
 ### Is LaserLab connected to Veilbreak or Discord?
-LaserLab optionally browses Veilbreak's published protocols and experiments using its public **read-only MCP catalog**. It links selected optical metadata to your local experiment as context only, not detector evidence. No Discord connection, automatic upload, or login is required. The live MCP bridge is pending end-to-end compatibility verification.
+LaserLab optionally browses Veilbreak's published protocols and experiments using its public **read-only MCP catalog**. It links selected optical metadata to your local experiment as context only, not detector evidence. No Discord connection, automatic upload, or login is required.
+
+Live public catalog and exact-ID reads were verified on November 1, 2026. Development source from [PR #60](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/60) adds local title/equipment/tag search, a reported-wavelength filter and paging through all downloaded references. It also fixes nested optical fields and converts Veilbreak's reported projection distance from feet to meters. Choose **Use selected protocol as reference**, then confirm the local link; reported community settings do not measure or replace your own setup.
+
+Existing native v0.8.2 downloads do not include these fixes. A live service check does not establish native/volunteer acceptance, a compatibility guarantee from Veilbreak, or permission to contribute results. Those remain open in [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41). See the [integration and compatibility notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/VEILBREAK_INTEGRATION.md) for limits and the opt-in maintainer check.
 
 ### How do I get a Veilbreak API key?
 **You do not need a key to use LaserLab's public Veilbreak catalog.** If you want one for Veilbreak's separate read-only REST API, choose **Help > Get optional Veilbreak API key** in LaserLab or visit [Veilbreak API Access](https://veilbreak.ai/api-access). Veilbreak asks for an email address; no account is required. Keys expire after 30 days, with one active key per email. LaserLab opens the official page but does not request, receive, or store the key. Never share a key in a bug report or Discord message.
