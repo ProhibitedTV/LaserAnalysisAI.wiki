@@ -7,6 +7,7 @@ This is a home for optical experiments, reproducible analysis, carefully documen
 - **[GitHub Discussions](https://github.com/ProhibitedTV/LaserAnalysisAI/discussions)** for interpretation questions, controlled experiment ideas, and community conversation.
 - **[GitHub Issues](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/new/choose)** for reproducible defects, feature requests, or documented scientific validity concerns.
 - **[Contribution guide](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/CONTRIBUTING.md)** for code, tests, documentation, and review standards.
+- **[Report a vulnerability privately](https://github.com/ProhibitedTV/LaserAnalysisAI/security/advisories/new)** for sensitive security findings. Private vulnerability reporting is enabled; do not put exploit details, secrets or participant data in public Issues or Discussions.
 
 Do not use Issues for claims of proof without a reproducible protocol, raw data authorization, and meaningful controls. Be specific and charitable when challenging an interpretation.
 
