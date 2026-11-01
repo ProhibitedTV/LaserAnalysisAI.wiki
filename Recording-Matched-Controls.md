@@ -16,6 +16,10 @@ Generated rotations, shuffles, blanks and synthetic calibration are not empirica
 
 ## Common quality problems
 
+In current development source, **Run → Check pair quality** (`pair-quality-v1`) compares declared pairs before analysis: recorded resolution, frame rate, encoding, setup details, copied-source checks, and a small sample of imported frames for approximate clipping/motion. **Unknown** means information is missing; **Mismatch** means a difference or problem needs review. Neither becomes matched automatically. Camera, exposure, focus and compression history are available under advanced capture details. Partly checked capture facts mean unknown; checked means yes and empty means no. Leave unknown settings unset.
+
+The check reads at most three already-imported frames per capture and never reopens the source video. It can miss problems elsewhere, and its approximate warnings are not optical validation. Different brightness or unequal known frame counts/durations remain descriptive. Run offers **Proceed as exploratory** when conditions are unresolved, preserving blind review and withholding inferential claims. Pair Quality details are sealed during review and restored after explicit unblinding. Existing native v0.8.2 downloads do not include it; see the [technical Pair Quality notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/pair_quality.md).
+
 **Clipped or saturated beam:** white-hot pixels can create artificial edges. Reduce exposure safely or improve capture conditions; never increase exposure by observing the beam directly.
 
 **Changing multiple things at once:** if the camera, wall, exposure, and optics all change, it is difficult to know which change caused a score difference.

@@ -27,6 +27,8 @@ Generated rotations, shuffles, blanks and noise are synthetic null probes. Synth
 
 The current paired method requires exactly one laser capture and one declared matched control per independent pair, a justified exchangeable design, distinct source/frame hashes and at least five pairs. Five is a minimum p-value-resolution rule, not a power guarantee. Pair IDs and assumptions are researcher declarations; different hashes cannot prove independent acquisition. Unknown or unsupported designs remain descriptive.
 
+New development runs also record **Pair Quality** (`pair-quality-v1`). Missing or mismatched comparison details withhold otherwise eligible inference; consistent checks do not establish optical validity, independence or statistical power. The check uses limited imported previews and researcher declarations, so it can miss problems. Older saved runs show **Not assessed in this saved run**, with original artifacts preserved and no retrospective pass invented. The check is unavailable during sealed review; details appear after unblinding in reports and exports. Existing native v0.8.2 downloads do not include it. See the [method and migration notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/pair_quality.md).
+
 ## Why OCR sometimes prints text
 
 Optical character recognition can generate plausible letters from noise, fringes, and textures. Examine the crop and preprocessing method, compare with null controls, and repeat with newly recorded data. A readable string is not automatically meaningful.
