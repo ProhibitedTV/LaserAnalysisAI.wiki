@@ -23,6 +23,9 @@ Generated negatives do not supply recorded controls. In the development `paired-
 ### Why isn't Tesseract giving me text?
 Tesseract is optional and may not be installed. The non-OCR detectors still work. See [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 
+### Can I check how often ordinary artifacts trigger the software?
+Development source includes the offline **optical-probes-v1** benchmark: ten synthetic cases with known task-specific truth, original/blur/JPEG probes, hashes and recorded feature/OCR failures. The public demo clips remain demonstration footage, not matched controls. Missing OCR is untested rather than a clean negative, and software-generated fixtures are never independent experimental evidence. See the [benchmark method and reference observations](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/optical_benchmark.md). Existing native v0.8.2 downloads do not include its command.
+
 ### What if I get no signal?
 A null result for the tested metrics and footage is a valuable outcome, not a failure to find something.
 

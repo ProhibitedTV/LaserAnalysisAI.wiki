@@ -31,6 +31,8 @@ New development runs also record **Pair Quality** (`pair-quality-v1`). Missing o
 
 ## Why OCR sometimes prints text
 
+The development **optical-probes-v1** benchmark records responses on known-text and no-text synthetic cases, including sensor noise, speckle-like intensity, block artifacts and static patterns. Its finite reference observations include false OCR responses; text output by itself is not validated language. The fixtures and preprocessing derivatives are correlated software probes, not independent experiments or estimates of real-world accuracy. See the [benchmark method and observations](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/optical_benchmark.md). Existing native v0.8.2 downloads do not include the benchmark command.
+
 Optical character recognition can generate plausible letters from noise, fringes, and textures. Examine the crop and preprocessing method, compare with null controls, and repeat with newly recorded data. A readable string is not automatically meaningful.
 
 ## What a null result means
