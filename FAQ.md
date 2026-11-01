@@ -32,6 +32,9 @@ Generated negatives do not supply recorded controls. In the development `paired-
 ### Why isn't Tesseract giving me text?
 Tesseract is optional and may not be installed. The non-OCR detectors still work. See [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 
+### What if Review is too tall for my window?
+Development source from [PR #63](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/63) scrolls the Review page inside the window. Use its outer vertical scrollbar to reach annotations and the filmstrip, then return to the top for the review-complete/unblind buttons. Existing native v0.8.2 downloads predate this fix; native and beginner acceptance of the next candidate remains open under [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48).
+
 ### Can I check how often ordinary artifacts trigger the software?
 Development source includes the offline **optical-probes-v1** benchmark: ten synthetic cases with known task-specific truth, original/blur/JPEG probes, hashes and recorded feature/OCR failures. The public demo clips remain demonstration footage, not matched controls. Missing OCR is untested rather than a clean negative, and software-generated fixtures are never independent experimental evidence. See the [benchmark method and reference observations](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/optical_benchmark.md). Existing native v0.8.2 downloads do not include its command.
 
