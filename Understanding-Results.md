@@ -43,4 +43,8 @@ The current recordings, detector settings, and control baseline did not establis
 
 ## Sharing results for review
 
+Development source now has **Compare → Compare unblinded sessions** (`session-comparison-v1`). Choose two to eight explicitly unblinded local experiments to view separate outcomes, source/control counts and compatibility warnings. Copied sources, frames or shared original acquisition lineage cannot establish independent replication. Missing lineage, different settings or absent pre-run commitments remain exploratory; there is no pooled p-value or combined score. Frame persistence, repeats within one capture and independent-session replication are distinct concepts.
+
+An optional plan can be recorded before an experiment's first analysis, fixing a non-identifying hypothesis token and primary-metric criterion. Original acquisition hashes and independence remain declarations, not proof or external preregistration. A privacy-reviewed summary export uses session/capture aliases and omits paths, raw hashes, private notes and OCR text; nothing uploads automatically. See the [session comparison method and saved-run notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/session_comparison.md). Existing native v0.8.2 downloads do not include this feature.
+
 Include protocol, version, capture geometry, control design, exclusions, and privacy-reviewed output. Avoid selective screenshots of only the most striking crops. Keep individual observations separate from image-detector scores. See [Community and Privacy](/ProhibitedTV/LaserAnalysisAI/wiki/Community-and-Privacy).

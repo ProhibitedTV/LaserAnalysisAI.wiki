@@ -29,6 +29,9 @@ Development source includes the offline **optical-probes-v1** benchmark: ten syn
 ### What if I get no signal?
 A null result for the tested metrics and footage is a valuable outcome, not a failure to find something.
 
+### Can I compare repeated sessions?
+Development source offers **Compare unblinded sessions** (`session-comparison-v1`) for two to eight local experiments. It distinguishes frame persistence from independently acquired repeats, flags reused sources and missing/incompatible designs, and keeps each session's result separate. Local pre-run commitments and acquisition declarations do not prove independence or preregistration, and no significance is pooled. Export is optional and requires privacy review. Read the [method and compatibility notes](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/session_comparison.md); existing native v0.8.2 downloads do not include the feature.
+
 ### Can I share results publicly?
 Yes, when lawful and consensual, after carefully reviewing the bundle and any unblinded provenance. Do not post private recordings or identifying information as part of troubleshooting.
 
