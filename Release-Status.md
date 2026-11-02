@@ -4,11 +4,20 @@ The current published native release is [v0.8.2](https://github.com/ProhibitedTV
 
 ## Qualification candidates
 
-[PR #67](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/67) adds source-identified, immutable candidate archives and a release workflow that runs both supported Python suites before building all four platforms. The [current qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41461413214) targets source `94cc088b962424499598ab89bf0c3f027d90c341`.
+[PR #67](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/67) adds source-identified, immutable candidate archives. [Merged PR #68](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/68) fixes native bundled-demo codec compatibility and checks source demo decoding before freezing.
 
-This run passed both supported Python suites (323 tests each). Windows x86_64 and macOS ARM64 passed the headless package checks. Linux x86_64 and macOS Intel failed bundled demo video decoding, so the four-platform candidate set is incomplete. A follow-up diagnosis is in progress. Actions artifacts are test candidates, not a published stable release. A successful build or offscreen test does not establish interactive usability or beginner comprehension.
+The [current qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412) targets source `3cc29d781b5d16c9fb4be345e39998e1d650e545`, whose files exactly match merged main commit `fdf848c24e082b9a457af23dac603641c0f1b915`. Both supported Python suites passed 323 tests each, and all four source/frozen demo, resource, diagnostic and benchmark checks passed. Actions artifacts are test candidates, not a published stable release. A successful build or offscreen test does not establish interactive usability or beginner comprehension.
 
-A separate local Windows archive from the same source passed its inner and outer checksum verification and headless package checks. Its native launch produced one LaserLab window, but both screenshot attempts returned `window capture timed out: timed out waiting on channel`, including a fresh-binding retry. No keyboard or pointer inputs were sent, and normal user preferences were unchanged. Native walkthrough and volunteer acceptance remain unverified.
+| Target | Candidate artifact | Headless package checks | Native walkthrough |
+| --- | --- | --- | --- |
+| Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153321948) | Passed | Unverified |
+| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153775494) | Passed | Unverified |
+| macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153097385) | Passed | Unverified |
+| macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153501193) | Passed | Unverified |
+
+Earlier Linux and Intel macOS demo failures were reproduced before freezing with newer OpenCV wheels. The corrected 4.12.0.88 baseline also [decoded every public fixture on all four targets](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465790307). Future codec updates have a separate manual compatibility probe and must still pass full package qualification.
+
+An earlier separate Windows archive from source `94cc088` passed its inner and outer checksum verification and headless package checks. Its native launch produced one LaserLab window, but both screenshot attempts returned `window capture timed out: timed out waiting on channel`, including a fresh-binding retry. No keyboard or pointer inputs were sent, and normal user preferences were unchanged. This does not qualify the current candidates: their native walkthrough and volunteer acceptance remain unverified.
 
 Candidate archives include `candidate-<source revision>` in their names. Check `BUILD-INFO.json` for version, target, source revision and build channel. The bundle contains `SHA256SUMS`; a separate `.zip.sha256` identifies the native archive. Maintainers should verify these before supplying an archive for field testing. If downloading an Actions artifact, its outer wrapper contains the native ZIP and checksum; extract the native ZIP to obtain the app and sample_media folder.
 
