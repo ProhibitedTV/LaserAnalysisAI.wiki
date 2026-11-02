@@ -1,5 +1,6 @@
 ### LaserLab
 - [Home](/ProhibitedTV/LaserAnalysisAI/wiki/Home)
+- [Release and candidate status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
 - [Getting Started](/ProhibitedTV/LaserAnalysisAI/wiki/Getting-Started)
 - [Recording Matched Controls](/ProhibitedTV/LaserAnalysisAI/wiki/Recording-Matched-Controls)
 - [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results)

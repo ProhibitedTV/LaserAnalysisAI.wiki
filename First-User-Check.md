@@ -1,6 +1,6 @@
 # First-user field check
 
-This voluntary 5–10 minute check targets the **next packaged onboarding build**, based on the development source merged in [PR #43](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/43). Existing public v0.8.2 downloads predate the walkthrough and practice banner. Use a maintainer-provided candidate identified by its build reference or file hash; record the version/platform from BUILD-INFO.json when provided and Help > About LaserLab. Source tests and screenshots do not prove that a shipped native build works.
+This voluntary 5–10 minute check targets the **next packaged onboarding build**, now preparing as **0.9.0.dev0**. Existing public v0.8.2 downloads predate the walkthrough and practice banner. Use a maintainer-provided candidate identified by its file hash and source revision; record version, target, build channel and source revision from BUILD-INFO.json, plus Help > About LaserLab. Maintainers should verify checksums before supplying candidates, so the walkthrough requires no command prompt. See [release and candidate status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status). Source tests and screenshots do not prove native usability or beginner comprehension.
 
 No Python installation, command prompt, account, API key or internet connection is needed for the bundled sample. Internet is needed only to obtain the app or open optional online guidance. Participation is optional; do not collect or submit new personal footage for this check.
 
