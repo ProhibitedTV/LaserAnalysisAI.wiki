@@ -6,14 +6,14 @@ The current published native release is [v0.8.2](https://github.com/ProhibitedTV
 
 [PR #67](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/67) adds source-identified, immutable candidate archives. [Merged PR #68](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/68) fixes native bundled-demo codec compatibility and checks source demo decoding before freezing.
 
-The [current qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412) targets source `3cc29d781b5d16c9fb4be345e39998e1d650e545`, whose files exactly match merged main commit `fdf848c24e082b9a457af23dac603641c0f1b915`. Both supported Python suites passed 323 tests each, and all four source/frozen demo, resource, diagnostic and benchmark checks passed. Actions artifacts are test candidates, not a published stable release. A successful build or offscreen test does not establish interactive usability or beginner comprehension.
+The [current qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810) targets source `dc2791815ed02760f4c6519e2222714a38129ab4`, whose files exactly match merged main commit `5f4cdc57876d4a836687448185d4a9a3dfed402f`. Both supported Python CI jobs passed. All four packages passed the offscreen dashboard render added in PR #69, plus the demo, resource, diagnostic and benchmark checks. The native walkthrough and first-user comprehension checks are still open.
 
 | Target | Candidate artifact | Headless package checks | Native walkthrough |
 | --- | --- | --- | --- |
-| Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153321948) | Passed | Unverified |
-| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153775494) | Passed | Unverified |
-| macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153097385) | Passed | Unverified |
-| macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465977412/artifacts/13153501193) | Passed | Unverified |
+| Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13199584247) | Passed | Unverified |
+| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200845015) | Passed | Unverified |
+| macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200461416) | Passed | Unverified |
+| macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200520711) | Passed | Unverified |
 
 Earlier Linux and Intel macOS demo failures were reproduced before freezing with newer OpenCV wheels. The corrected 4.12.0.88 baseline also [decoded every public fixture on all four targets](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465790307). Future codec updates have a separate manual compatibility probe and must still pass full package qualification.
 
