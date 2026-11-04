@@ -40,11 +40,9 @@ Use **Export** for a blinded review bundle or a more complete report. Check that
 
 Continue with [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results), or check [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 
-## Onboarding in development source
+## First launch in v0.9.1
 
-For an optional voluntary check of the next packaged candidate, use the [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). Native and volunteer acceptance remain separate from source tests; existing v0.8.2 downloads do not contain these controls.
-
-The walkthrough, friendly recording labels, fresh demo folders, and **Try your own footage** action below were merged into development source in [PR #43](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/43). They are not included in a new public desktop release yet. Already-downloaded v0.8.2 files do not gain these controls automatically. Native interactive and volunteer acceptance remain open under [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48).
+The v0.9.1 desktop release includes the walkthrough, plain-language recording labels, a fresh practice folder for each demo, and **Try your own footage**. If you want to help test this flow, use the first-user checklist and record where you got stuck. [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) · [Acceptance tracking](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48)
 
 You can learn the app without Python, an API key, a Veilbreak login, or specialized research training. Start with **Run bundled demo** to see what the controls do; then use **Analyze my footage** when you have recordings to examine. The app creates/opens a local experiment folder, then prompts you to pick footage.
 

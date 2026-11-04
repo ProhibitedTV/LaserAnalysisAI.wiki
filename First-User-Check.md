@@ -1,6 +1,6 @@
 # First-user field check
 
-This voluntary 5–10 minute check targets the **v0.9.1 draft assets**. Use an archive identified by its file hash and source revision. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Release and candidate status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
+This voluntary 5–10 minute check uses the **published v0.9.1 desktop release**. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Download v0.9.1](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.1) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
 
 No Python installation, command prompt, account, API key or internet connection is needed for the bundled sample. Internet is needed only to obtain the app or open optional online guidance. Participation is optional; do not collect or submit new personal footage for this check.
 
