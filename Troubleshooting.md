@@ -6,6 +6,17 @@
 - Releases are currently unsigned. Inspect system security prompts; do not globally disable operating-system protections.
 - Check BUILD-INFO.json for the build version and platform.
 
+### Linux v0.9.1 on Ubuntu 24.04
+
+The Linux dashboard uses Qt’s X11 backend. If the app reports that it cannot load the `xcb` platform plugin, install the runtime libraries used in the Ubuntu 24.04 launch check and open LaserLab again.
+
+```bash
+sudo apt install libgl1 libxcb-image0 libxcb-shape0 libxcb-render-util0 \
+  libxcb-icccm4 libxcb-keysyms1 libxcb-xinerama0 libxkbcommon-x11-0 libxcb-xkb1
+```
+
+Package names may differ on other distributions. [Ubuntu XCB packages](https://packages.ubuntu.com/search?arch=amd64&keywords=libxcb&suite=noble)
+
 ## The demo cannot find media
 Keep the sample_media directory supplied with the extracted archive. The public video fixtures are a practice set, not controlled evidence.
 
