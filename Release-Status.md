@@ -11,13 +11,15 @@ The tag points to source `94666e24b98bd0fec129cce22be213de950ebd1f`. Both Python
 | Target | Candidate artifact | Headless package checks | Native walkthrough |
 | --- | --- | --- | --- |
 | Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13290638699) | Passed | Launch observed, walkthrough pending |
-| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13290673599) | Passed | Unverified |
+| Linux x86_64 | [Tagged build wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13290673599) | Passed | X11 launch failed |
 | macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13291488464) | Passed | Unverified |
 | macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13291442860) | Passed | Unverified |
 
 Earlier Linux and Intel macOS demo failures were reproduced before freezing with newer OpenCV wheels. The corrected 4.12.0.88 baseline also [decoded every public fixture on all four targets](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465790307). Future codec updates have a separate manual compatibility probe and must still pass full package qualification.
 
 The verified Windows draft opened a LaserLab window. Desktop automation timed out during activation and direct capture, including retries with a fresh window binding. The walkthrough still needs visual interaction and a first-user result.
+
+The exact Linux draft ZIP aborts on Ubuntu 24.04 under a virtual X11 display. Qt tries to load the platform plugin from OpenCV’s Qt directory. Installing the missing X11 libraries did not resolve the startup failure. The Linux correction and a packaged X11 launch check are in review. [Reproduction](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41767162223) · [PR #71](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/71)
 
 Check `BUILD-INFO.json` for version, target, source revision and build channel. The bundle contains `SHA256SUMS` and the separate `.zip.sha256` identifies the native archive. If downloading an Actions artifact, extract the outer wrapper to obtain the native ZIP and its checksum, then extract the native ZIP to obtain the app and sample_media folder.
 
