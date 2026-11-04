@@ -1,25 +1,25 @@
 # Release and candidate status
 
-The current published native release is [v0.8.2](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.8.2). It retains its original behavior. Development source is **0.9.0.dev0** and includes the newer onboarding, independent-pair inference, OCR-validity and support features described elsewhere in this Wiki.
+The current public release is **v0.8.2**. The **v0.9.0** release is staged as a draft with four verified ZIPs, four checksum files and release notes. [Public release v0.8.2](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.8.2)
 
 ## Qualification candidates
 
 [PR #67](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/67) adds source-identified, immutable candidate archives. [Merged PR #68](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/68) fixes native bundled-demo codec compatibility and checks source demo decoding before freezing.
 
-The [current qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810) targets source `dc2791815ed02760f4c6519e2222714a38129ab4`, whose files exactly match merged main commit `5f4cdc57876d4a836687448185d4a9a3dfed402f`. Both supported Python CI jobs passed. All four packages passed the offscreen dashboard render added in PR #69, plus the demo, resource, diagnostic and benchmark checks. The native walkthrough and first-user comprehension checks are still open.
+The tag points to source `94666e24b98bd0fec129cce22be213de950ebd1f`. Both Python CI jobs passed. All four tagged packages passed the offscreen dashboard render, demo, resource, diagnostic and benchmark checks. Each downloaded draft ZIP matched its sidecar and every internal file checksum. [Tagged qualification run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894)
 
 | Target | Candidate artifact | Headless package checks | Native walkthrough |
 | --- | --- | --- | --- |
-| Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13199584247) | Passed | Unverified |
-| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200845015) | Passed | Unverified |
-| macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200461416) | Passed | Unverified |
-| macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41567874810/artifacts/13200520711) | Passed | Unverified |
+| Windows x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13290638699) | Passed | Launch observed, walkthrough pending |
+| Linux x86_64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13290673599) | Passed | Unverified |
+| macOS Intel | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13291488464) | Passed | Unverified |
+| macOS ARM64 | [Download wrapper](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41762824894/artifacts/13291442860) | Passed | Unverified |
 
 Earlier Linux and Intel macOS demo failures were reproduced before freezing with newer OpenCV wheels. The corrected 4.12.0.88 baseline also [decoded every public fixture on all four targets](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41465790307). Future codec updates have a separate manual compatibility probe and must still pass full package qualification.
 
-An earlier separate Windows archive from source `94cc088` passed its inner and outer checksum verification and headless package checks. Its native launch produced one LaserLab window, but both screenshot attempts returned `window capture timed out: timed out waiting on channel`, including a fresh-binding retry. No keyboard or pointer inputs were sent, and normal user preferences were unchanged. This does not qualify the current candidates: their native walkthrough and volunteer acceptance remain unverified.
+The verified Windows draft opened a LaserLab window. Desktop automation timed out during activation and direct capture, including retries with a fresh window binding. The walkthrough still needs visual interaction and a first-user result.
 
-Candidate archives include `candidate-<source revision>` in their names. Check `BUILD-INFO.json` for version, target, source revision and build channel. The bundle contains `SHA256SUMS`; a separate `.zip.sha256` identifies the native archive. Maintainers should verify these before supplying an archive for field testing. If downloading an Actions artifact, its outer wrapper contains the native ZIP and checksum; extract the native ZIP to obtain the app and sample_media folder.
+Check `BUILD-INFO.json` for version, target, source revision and build channel. The bundle contains `SHA256SUMS` and the separate `.zip.sha256` identifies the native archive. If downloading an Actions artifact, extract the outer wrapper to obtain the native ZIP and its checksum, then extract the native ZIP to obtain the app and sample_media folder.
 
 Use a separate candidate folder and the bundled practice demo. Do not request or submit personal recordings for qualification. Follow the [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) and review any support bundle before sharing it.
 
