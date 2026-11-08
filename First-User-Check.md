@@ -1,6 +1,6 @@
 # First-user field check
 
-This voluntary 5–10 minute check uses the **published v0.9.1 desktop release**. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Download v0.9.1](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.1) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
+This voluntary 5–10 minute check uses the **published v0.9.2 desktop release**. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Download v0.9.2](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.2) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
 
 No Python installation, command prompt, account, API key or internet connection is needed for the bundled sample. Internet is needed only to obtain the app or open optional online guidance. Participation is optional; do not collect or submit new personal footage for this check.
 
@@ -16,6 +16,10 @@ No Python installation, command prompt, account, API key or internet connection 
 8. Open **Help > System Check**. Missing optional Tesseract should be explained as unavailable. Try **Export Support Bundle** locally and inspect diagnostics.json and laserlab.log before sharing. Export completion should remind you to review the contents. Path redaction does not guarantee anonymity; remove any remaining private text. For launch, file or codec problems, use [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting) or **Help > Report a problem**. Reading guidance requires no GitHub account.
 9. Reopen the unblinded practice demo and choose **Export > Show community data tools > Review local results exchange**. Confirm the practice label and that source hashes/reference IDs default off. Save should require an explicit review acknowledgement; changing an option should clear it. Cancel the preview or destination picker and confirm no export is created. No personal recording or provider submission is needed for this check.
 10. Optional online check: under the same community tools, confirm public catalog saving starts off. If you choose to test it, enable saving and explicitly refresh public protocols, then open the saved copy. The picker should identify a saved copy with the same retrieval time and a 24-hour expiry. Turn saving off to stop cache use, or choose **Clear saved catalogs** to remove the saved copies. No personal recordings, provider key or submission are needed; the bundled-demo check still works without internet.
+
+## Task-completion check
+
+For v0.9.2, try closing the dashboard while the bundled demo is still running. It should stay open and ask you to wait. Once the task finishes, closing should work normally; reopen the saved demo through **File > Open Recent**. If the demo finished before you tried closing, record that the busy-close check was not exercised.
 
 ## Tell us what confused you
 

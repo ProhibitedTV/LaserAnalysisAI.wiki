@@ -1,6 +1,6 @@
 # Welcome to the LaserLab Wiki
 
-**Release status.** **v0.9.1** is available for Windows, Linux, and macOS. The Windows first-user walkthrough is still open. [Download v0.9.1](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.1) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
+**Release status.** **v0.9.2** is available for Windows, Linux, and macOS. The Windows first-user walkthrough is still open. [Download v0.9.2](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.2) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
 
 **LaserLab** is an open-source, local-first desktop application for exploring patterns in recorded laser, diffraction, and speckle footage. It can compare image features with control recordings, preserve blind review, and generate reports others can audit.
 

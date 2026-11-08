@@ -28,11 +28,11 @@ A source role is used by the software for blinding; labeling a recording "laser"
 
 Go to **Run**, review quality warnings and estimate the work, then run the analysis. In **Review**, examine images, crops, and proposed candidate regions **without** seeing source attribution. Save notes before revealing the roles.
 
-v0.9.1 has **Run → Check pair quality** (`pair-quality-v1`). It puts mismatches and missing details first, with **Matched**, **Mismatch**, and **Unknown** statuses. Run rechecks the declared pairs and offers **Proceed as exploratory** or **Cancel** when details are unresolved; exploratory analysis withholds significance claims. Consistent checks do not validate the experiment. This feature is not in older native v0.8.2 downloads. See [Recording Matched Controls](/ProhibitedTV/LaserAnalysisAI/wiki/Recording-Matched-Controls) for the limits.
+v0.9.1 and later have **Run → Check pair quality** (`pair-quality-v1`). It puts mismatches and missing details first, with **Matched**, **Mismatch**, and **Unknown** statuses. Run rechecks the declared pairs and offers **Proceed as exploratory** or **Cancel** when details are unresolved; exploratory analysis withholds significance claims. Consistent checks do not validate the experiment. This feature is not in older native v0.8.2 downloads. See [Recording Matched Controls](/ProhibitedTV/LaserAnalysisAI/wiki/Recording-Matched-Controls) for the limits.
 
 After inspection, **Mark review complete**, then explicitly **Unblind and compare**. Review the matched-control statistics and caveats. An OCR fragment is a detector output, not decoded language.
 
-In v0.9.1 using `paired-capture-v2`, one laser video and one comparison video remain descriptive; extra frames are not independent repeats. Inferential results require at least five truthfully declared independent matched pairs and a justified exchangeable design. Five is a minimum p-value-resolution rule, not a power guarantee. Missing controls/designs show **not tested**, and too few pairs show **insufficient independent samples**. Older native v0.8.2 downloads retain the older method. Read [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results) before interpreting significance.
+In v0.9.1 and later using `paired-capture-v2`, one laser video and one comparison video remain descriptive; extra frames are not independent repeats. Inferential results require at least five truthfully declared independent matched pairs and a justified exchangeable design. Five is a minimum p-value-resolution rule, not a power guarantee. Missing controls/designs show **not tested**, and too few pairs show **insufficient independent samples**. Older native v0.8.2 downloads retain the older method. Read [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results) before interpreting significance.
 
 ## 5. Share only if you choose
 
@@ -40,9 +40,9 @@ Use **Export** for a blinded review bundle or a more complete report. Check that
 
 Continue with [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results), or check [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 
-## First launch in v0.9.1
+## First launch in v0.9.2
 
-The v0.9.1 desktop release includes the walkthrough, plain-language recording labels, a fresh practice folder for each demo, and **Try your own footage**. If you want to help test this flow, use the first-user checklist and record where you got stuck. [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) · [Acceptance tracking](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48)
+The v0.9.2 desktop release includes the walkthrough, plain-language recording labels, a fresh practice folder for each demo, and **Try your own footage**. If you want to help test this flow, use the first-user checklist and record where you got stuck. [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) · [Acceptance tracking](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48)
 
 You can learn the app without Python, an API key, a Veilbreak login, or specialized research training. Start with **Run bundled demo** to see what the controls do; then use **Analyze my footage** when you have recordings to examine. The app creates/opens a local experiment folder, then prompts you to pick footage.
 
