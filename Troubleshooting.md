@@ -1,5 +1,13 @@
 # Troubleshooting
 
+## Opening a saved experiment in v0.9.3
+
+**Open existing experiment** and **Open Recent** require the complete saved experiment folder containing `manifest.json`. Selecting an empty or unrelated folder shows a recovery message and keeps the previous experiment open. Use **Create / Open** or **Analyze my footage** when starting a new experiment.
+
+If LaserLab reports that a sealed review's saved report could not be read, restore the complete experiment/run files from a backup. Keep the current folder for diagnosis if a complete backup is unavailable. A readable, consistent sealed report is needed to reopen that review while keeping source roles hidden. Help > System Check and Export Support Bundle can provide local diagnostics; inspect them before sharing.
+
+Malformed metadata or report fields also reject the open before changing the current workspace. Current metadata can be opened without an unnecessary rewrite; older metadata may still need a writable location for a required upgrade.
+
 ## The desktop app does not start
 - Extract the *entire* release archive and keep all its files together.
 - Choose the archive for your platform and CPU architecture.

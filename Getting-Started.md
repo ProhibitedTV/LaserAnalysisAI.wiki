@@ -40,9 +40,9 @@ Use **Export** for a blinded review bundle or a more complete report. Check that
 
 Continue with [Understanding Results](/ProhibitedTV/LaserAnalysisAI/wiki/Understanding-Results), or check [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting).
 
-## First launch in v0.9.2
+## First launch in v0.9.3
 
-The v0.9.2 desktop release includes the walkthrough, plain-language recording labels, a fresh practice folder for each demo, and **Try your own footage**. If you want to help test this flow, use the first-user checklist and record where you got stuck. [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) · [Acceptance tracking](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48)
+The v0.9.3 desktop release includes the walkthrough, plain-language recording labels, a fresh practice folder for each demo, and **Try your own footage**. If you want to help test this flow, use the first-user checklist and record where you got stuck. [First-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check) · [Acceptance tracking](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48)
 
 You can learn the app without Python, an API key, a Veilbreak login, or specialized research training. Start with **Run bundled demo** to see what the controls do; then use **Analyze my footage** when you have recordings to examine. The app creates/opens a local experiment folder, then prompts you to pick footage.
 
@@ -53,3 +53,7 @@ Under **Setup > Add Capture**, the recording-role menu uses friendly names like 
 There is a **How it works** button on the first screen and a **Help > First-time walkthrough** menu item. You may continue with the advanced controls when ready; the beginning steps do not change the blinding or evidence requirements.
 
 Each demo runs in a new practice folder. Its practice label stays visible during review and in saved reports and exported ZIP files. When you choose **Try your own footage**, select a separate personal experiment folder before choosing a recording. Canceling keeps the demo open. A folder already marked as a demo cannot receive personal recordings through this shortcut.
+
+## Reopen saved work
+
+Choose **Open existing experiment** or **File > Open Recent** for a saved folder containing `manifest.json`. In v0.9.3, a missing folder, invalid metadata or unreadable sealed review shows recovery guidance and keeps the previous experiment open. Use **Create / Open** to create a new experiment. Keep the complete experiment/run files together and restore damaged saved files from a backup.

@@ -1,6 +1,6 @@
 # First-user field check
 
-This voluntary 5–10 minute check uses the **published v0.9.2 desktop release**. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Download v0.9.2](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.2) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
+This voluntary 5–10 minute check uses the **published v0.9.3 desktop release**. Record the version, target, build channel and source revision from `BUILD-INFO.json`, plus the version shown under Help > About LaserLab. Maintainers verify the checksums before supplying the archive, so the walkthrough requires no command prompt. [Download v0.9.3](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.3) · [Qualification status](/ProhibitedTV/LaserAnalysisAI/wiki/Release-Status)
 
 No Python installation, command prompt, account, API key or internet connection is needed for the bundled sample. Internet is needed only to obtain the app or open optional online guidance. Participation is optional; do not collect or submit new personal footage for this check.
 
@@ -19,7 +19,11 @@ No Python installation, command prompt, account, API key or internet connection 
 
 ## Task-completion check
 
-For v0.9.2, try closing the dashboard while the bundled demo is still running. It should stay open and ask you to wait. Once the task finishes, closing should work normally; reopen the saved demo through **File > Open Recent**. If the demo finished before you tried closing, record that the busy-close check was not exercised.
+For v0.9.3, try closing the dashboard while the bundled demo is still running. It should stay open and ask you to wait. Once the task finishes, closing should work normally; reopen the saved demo through **File > Open Recent**. If the demo finished before you tried closing, record that the busy-close check was not exercised.
+
+## Saved-experiment recovery check
+
+For the v0.9.3 saved-experiment check, leave the demo open, choose **Open existing experiment**, and select a separate empty test folder. LaserLab should explain that this is not a saved experiment and keep the demo open. The selected folder should remain empty. **Create / Open** and **Analyze my footage** are the choices for starting a new experiment.
 
 ## Tell us what confused you
 
