@@ -30,3 +30,20 @@ Use a separate candidate folder and the bundled practice demo. Do not request or
 The maintainer approved publication of v0.9.1 while the Windows walkthrough remained pending. The release notes record that gap. The outstanding native and first-user checks are tracked in [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48), with beginner and comprehension work in [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44) and [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47).
 
 Tag builds must match the application version and exact source commit, and stage a draft rather than publishing automatically. The actual draft assets require qualification before promotion; rebuilding after acceptance requires requalification. See the [maintainer release procedure](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/release_qualification.md). Veilbreak contribution permissions and researcher acceptance remain separate work under [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41).
+
+## Post-release candidate — November 8, 2026
+
+[PR #74](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/74) keeps the dashboard open until background work and its queued completion finish. [PR #76](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/76) makes smoke checks stop at the first failed native command, fixes the local demo launcher's exit code, and removes its workstation-specific Python default. Both are merged. Public v0.9.1 remains the release listed above; these later changes are available in source and the candidate artifacts below.
+
+The candidate source is `a0c97924180375c71d05e3b1b328589da166b127`. Its files match merged main `0c4ea6f54b04b4d641f88b067c6eb45391999f9e`, with source tree `e23b3d47bf5d1014b0454a589a19e938e143aa04`. All 330 tests passed on Python 3.10 and 3.11, and final-revision code review completed without findings. All four native builds, their headless package checks and the extracted Linux virtual-X11 launch passed. Independent download verification matched the four archive sidecars, all 58 internal file hashes, and each package's clean candidate source identity. [Candidate qualification](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226449005) · [PR CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226451409) · [Merged-main CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42507330987)
+
+| Target | Candidate artifact |
+| --- | --- |
+| Windows x86_64 | [Download artifact](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226449005/artifacts/13506781091) |
+| Linux x86_64 | [Download artifact](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226449005/artifacts/13506228493) |
+| macOS Intel | [Download artifact](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226449005/artifacts/13506985967) |
+| macOS ARM64 | [Download artifact](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42226449005/artifacts/13505984194) |
+
+These Actions artifacts require GitHub access and expire under GitHub's artifact retention policy. Each contains a native ZIP and its `.sha256` sidecar. Candidate filenames include `candidate-a0c979241803` so they can be distinguished from the published release.
+
+The verified Windows candidate ZIP has SHA-256 `fce774a811a84d81c851c2f913f2eedac990e0691a83020c666f48233e59f571`. It opened a dashboard window on November 8. Capture returned `FrameArrived timed out: timed out waiting on channel`, then `window capture timed out: timed out waiting on channel` after selecting the window again. No walkthrough or volunteer pass is claimed; #44, #47 and #48 remain open.
