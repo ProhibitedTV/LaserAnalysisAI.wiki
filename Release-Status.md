@@ -2,6 +2,14 @@
 
 **v0.9.1** is the latest public release. It includes four verified ZIPs, their SHA-256 files, and release notes. [Public release v0.9.1](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.1)
 
+## v0.9.2 draft — November 8, 2026
+
+The patch release is staged as a [maintainer draft](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/untagged-36761ab2a855046f59cf). It includes the guarded dashboard close and stricter smoke checks from PRs #74 and #76. [PR #77](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/77) prepared the version; tag `v0.9.2` points to `0b77f2d85727207d9136b07187f3279c5098cb6d`, tree `697d7b6b3c3a29edeb58e11c08f84da3f0340f01`.
+
+The exact tagged source passed all 330 tests on each of Python 3.10 and 3.11. All four native builds and headless package checks passed, including extracted Linux startup under virtual X11. Independent verification matched all eight attached GitHub asset digests, all four archive sidecars, all 58 internal file hashes and the clean tagged source identity. [Tagged qualification](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42508250654) · [Main CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42508237974)
+
+The Windows ZIP SHA-256 is `b11a009045a9c806741b5d3a20ba5edc888efb238471b99f66370c9d505143b7`. The draft notes disclose that its interactive first-user walkthrough remains unverified. Capture failed twice on the preceding qualified candidate, and no native/volunteer acceptance is inferred for this draft. Publication awaits a maintainer decision; the earlier exception applied to v0.9.1. #44, #47 and #48 remain open.
+
 ## Release qualification
 
 [PR #67](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/67) adds source-identified, immutable candidate archives. [Merged PR #68](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/68) fixes native bundled-demo codec compatibility and checks source demo decoding before freezing.
