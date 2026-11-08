@@ -8,7 +8,7 @@ Extract the complete ZIP for your operating system and CPU. Each download has an
 
 | Target | Download | Archive checksum | Headless package checks | Interactive walkthrough |
 | --- | --- | --- | --- | --- |
-| Windows x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-windows-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-windows-x86_64.zip.sha256) | Passed | Unverified |
+| Windows x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-windows-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-windows-x86_64.zip.sha256) | Passed | Launch observed; walkthrough unverified |
 | Linux x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-linux-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-linux-x86_64.zip.sha256) | Passed; extracted virtual-X11 launch passed | Unverified |
 | macOS Intel | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-macos-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-macos-x86_64.zip.sha256) | Passed | Unverified |
 | macOS ARM64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-macos-arm64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.2/LaserLab-v0.9.2-macos-arm64.zip.sha256) | Passed | Unverified |
@@ -19,7 +19,7 @@ Independent download verification matched all eight attached GitHub asset digest
 
 ## Open acceptance checks
 
-The maintainer authorized publication of v0.9.2 with the Windows interactive first-user walkthrough still unverified. The release notes disclose this gap. Capture failed twice on the preceding qualified candidate, so no interactive or volunteer acceptance is inferred for the released build. [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) remains open, along with beginner completion [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44) and first-user comprehension [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47).
+The maintainer authorized publication of v0.9.2 with the Windows interactive first-user walkthrough still unverified. The release notes disclose this gap. After publication, the exact verified Windows archive opened a dashboard window. Initial and fresh-window capture attempts both returned `window capture timed out: timed out waiting on channel`; no UI input or walkthrough pass is claimed. [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) remains open, along with beginner completion [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44) and first-user comprehension [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47).
 
 Use the bundled practice demo and the [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). Do not request or submit personal recordings for qualification. Review support bundles before sharing. Linux prerequisites remain in [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting#linux-v091-on-ubuntu-2404). Provider contribution permissions and willing-researcher acceptance remain separate work under [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41).
 
