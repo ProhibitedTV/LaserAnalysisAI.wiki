@@ -43,4 +43,6 @@ Record pass/fail, the exact step, expected behavior and actual behavior. If you 
 
 ## Acceptance boundaries
 
+[#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) is the canonical field-acceptance issue. Onboarding #44 and results-language #47 were closed as duplicates after their exact remaining criteria were transferred to #48, still unchecked. A tester must complete the native demo and explain demo versus real comparison and the meaning of a null result; no such result is inferred from source tests.
+
 Maintainers record Python/CI, headless packaging, native visual interaction and willing-volunteer results separately. A platform pass or volunteer result must describe work that actually occurred. Repeated demos, cancellations, failure recovery and preserved personal experiments need explicit checks. Keep #48 open until packaged field acceptance is complete; do not publish a release solely because source tests pass.

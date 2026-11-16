@@ -25,9 +25,17 @@ ZIPs are staged beside their destination, flushed and synced, then replaced only
 
 During blinded review, source protection reads an integrity-checked sealed map solely to prevent overwrites. It does not unblind the review or add private source paths to the ZIP. If that map is missing, changed or inconsistent, export stops. Restore the matching saved experiment/run from a backup or choose another experiment. Do not edit hidden run files to bypass this check.
 
+## Development source after v0.9.5
+
+[PR #86](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/86) fixes [#85](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/85): GUI candidate previews now share image-path validation with review ZIP export. Previews must stay in the selected run; legacy imported-frame fallback requires unblinding and remains inside the experiment. Invalid or changed saved selections clear old previews. All 367 tests passed on each supported Python version, all smokes passed and final-source review found no issues. [Final PR CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/43803767241)
+
+This correction is merged into main at `97b2b202e99e424c0f3b608b9fbae710c7961771`. Existing public v0.9.5 packages are unchanged; no new native release is claimed for this follow-up.
+
 ## Open acceptance checks
 
-Publication follows the maintainer's authorization with the interactive gap disclosed. Native first-user walkthroughs and volunteer acceptance remain **unverified**. A November 15 recheck of the published v0.9.3 Windows app opened a dashboard window, but initial capture returned `FrameArrived timed out: timed out waiting on channel`; fresh-window recovery returned `window capture timed out: timed out waiting on channel`. No UI input was sent and this does not qualify v0.9.5 interaction. [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44), [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47) and [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) remain open.
+Publication follows the maintainer's authorization with the interactive gap disclosed. Native first-user walkthroughs and volunteer acceptance remain **unverified**. [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) is now the canonical field-acceptance issue. The exact remaining beginner demo and results-comprehension criteria from [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44) and [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47) were transferred there, still unchecked; those two issues are closed as duplicates.
+
+A November 15 recheck of the exact v0.9.5 Windows release opened a dashboard window and exposed Start controls through accessibility. Initial capture returned `FrameArrived timed out: timed out waiting on channel`; fresh-window retry returned `window capture timed out: timed out waiting on channel`. An accessibility-only How it works action returned `coordinate input geometry is unavailable`; refreshed state still showed Start. Both Windows executables still match their qualified checksums. No native walkthrough, demo completion or beginner pass is established.
 
 Use the bundled practice demo and [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). No personal footage is needed. Review support exports before sharing. Provider contribution permission and willing-researcher acceptance remain separate work under [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41).
 
