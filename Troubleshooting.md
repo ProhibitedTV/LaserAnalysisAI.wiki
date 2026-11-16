@@ -45,3 +45,9 @@ v0.9.1 records **filesystem-paths-v2** in diagnostics. It removes full recognize
 Use the [bug report form](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/new/choose) with your OS, version, reproduction steps, expected result, and any safe error output.
 
 For deeper installation and protocol details, see [Researcher Workflow](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/researcher_workflow.md).
+
+## Review export recovery in v0.9.5
+
+Choose a separate folder for review ZIPs. The app protects its saved manifest, analysis runs, imported frames and original captures, including original image-set folders. An experiment/exports/ folder is supported when it lies outside an original source directory.
+
+If writing or replacement fails, an earlier complete ZIP should remain readable. Close any app holding the destination open and retry. If the app says the sealed source map is unavailable or inconsistent, restore the matching saved experiment/run from a backup or choose another experiment. Editing or deleting hidden run files can break blinded review; export stops rather than risking an original capture.

@@ -1,29 +1,40 @@
 # Release and candidate status
 
-**v0.9.3 is the latest public release**, published on November 8, 2026. It contains safer saved-experiment opening and sealed-review recovery from PR #79. [Release notes and downloads](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.3)
+**v0.9.5 is the latest public release**, published on November 15, 2026 (America/Denver). It preserves the active workspace on failed demos, confines saved review paths and protects research data during review ZIP export. [Release notes and downloads](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.5)
 
 ## Download and qualification
 
-Extract the complete ZIP for your operating system and CPU. Each download has an adjacent SHA-256 sidecar, and each bundle contains `BUILD-INFO.json` and `SHA256SUMS`. No Python installation is required for the native desktop app.
+Extract the complete ZIP for your operating system and CPU. No Python installation is required. Each download has a SHA-256 sidecar; each bundle contains BUILD-INFO.json and SHA256SUMS.
 
 | Target | Download | Archive checksum | Headless package checks | Interactive walkthrough |
 | --- | --- | --- | --- | --- |
-| Windows x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-windows-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-windows-x86_64.zip.sha256) | Passed | Unverified |
-| Linux x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-linux-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-linux-x86_64.zip.sha256) | Passed; extracted virtual-X11 launch passed | Unverified |
-| macOS Intel | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-macos-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-macos-x86_64.zip.sha256) | Passed | Unverified |
-| macOS ARM64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-macos-arm64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.3/LaserLab-v0.9.3-macos-arm64.zip.sha256) | Passed | Unverified |
+| Windows x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-windows-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-windows-x86_64.zip.sha256) | Passed | Unverified |
+| Linux x86_64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-linux-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-linux-x86_64.zip.sha256) | Passed; extracted virtual-X11 startup passed | Unverified |
+| macOS Intel | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-macos-x86_64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-macos-x86_64.zip.sha256) | Passed | Unverified |
+| macOS ARM64 | [ZIP](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-macos-arm64.zip) | [SHA-256](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/download/v0.9.5/LaserLab-v0.9.5-macos-arm64.zip.sha256) | Passed | Unverified |
 
-[PR #79](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/79) implements the recovery fixes and prepares the patch version. Tag `v0.9.3` identifies source `e0b84ffd1fdd5be543e97fcdec5861eaa5345e76`, tree `19b1b210c9617719c6c9a353e5f36eb259455f70`. All 340 tests passed on each of Python 3.10 and 3.11, and final-revision review completed without findings. All four builds passed dashboard rendering, resource lookup, bundled-demo, diagnostic and benchmark checks. The extracted Linux ZIP opened under virtual X11 with the documented Ubuntu runtime libraries. [Tagged qualification](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42526091543) · [Main CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42526069281)
+Source is `df0a994bcd985fe49bda6adda897c488c4f21e8f`, tree `781fc664ca68f14f0de8c6e1858dc2b3a84a1903`. PRs [#81](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/81), [#82](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/82), [#83](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/83) and [#84](https://github.com/ProhibitedTV/LaserAnalysisAI/pull/84) provide the fixes. Final-source review completed without findings. All **361 tests passed on each supported Python version**, with GUI, CLI, fixture, benchmark and protocol smokes. All four native builds passed packaged dashboard rendering, resources, bundled demo, diagnostics and synthetic benchmark checks. [Tagged qualification](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/43793049048) · [Main CI](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/43793012281)
 
-Independent download verification matched all eight attached GitHub asset digests, all four archive sidecars, all 58 internal file hashes and the clean tagged source identity. Publication retained those exact assets. All eight public download URLs returned HTTP 200 after publication. The Windows ZIP SHA-256 is `b77fa720ac0892fe77f44ff861845357b93cd04c240254c55a02ca4000168b0d`.
+Independent verification matched all eight GitHub asset digests, all four sidecars, all 58 internal file hashes and the exact clean tagged source identity. Publication retained the verified assets; all eight unauthenticated download checks returned HTTP 200. The Windows ZIP SHA-256 is `946d2e5263932a22e80623784890fa3754976ea0f64d67f4a33c67217693c541`.
+
+The exact extracted Windows CLI also refused all seven protected destinations, including an original image during blinded review. Normal ZIP replacement succeeded. A forced Windows file-lock replacement failure preserved the earlier ZIP and removed staging files. Saved research files and the sealed map remained unchanged; the ZIP omitted sealed source identifiers and the private map. These are packaged CLI checks, separate from native UI acceptance.
+
+## Review export recovery
+
+ZIPs are staged beside their destination, flushed and synced, then replaced only after completion. Existing complete exports survive write or replacement failure. Use a separate export folder; experiment/exports/ is supported. The manifest, all analysis runs, imported frames, original source files and original image-set directories are protected destinations.
+
+During blinded review, source protection reads an integrity-checked sealed map solely to prevent overwrites. It does not unblind the review or add private source paths to the ZIP. If that map is missing, changed or inconsistent, export stops. Restore the matching saved experiment/run from a backup or choose another experiment. Do not edit hidden run files to bypass this check.
 
 ## Open acceptance checks
 
-The maintainer authorized publication of v0.9.3 with the Windows interactive first-user walkthrough still unverified. The release notes disclose this gap. Capture attempts on earlier builds timed out. No interactive or volunteer acceptance is inferred for v0.9.3 from automated checks or earlier launch observations. [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) remains open, along with beginner completion [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44) and first-user comprehension [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47).
+Publication follows the maintainer's authorization with the interactive gap disclosed. Native first-user walkthroughs and volunteer acceptance remain **unverified**. A November 15 recheck of the published v0.9.3 Windows app opened a dashboard window, but initial capture returned `FrameArrived timed out: timed out waiting on channel`; fresh-window recovery returned `window capture timed out: timed out waiting on channel`. No UI input was sent and this does not qualify v0.9.5 interaction. [#44](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/44), [#47](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/47) and [#48](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/48) remain open.
 
-Use the bundled practice demo and the [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). Do not request or submit personal recordings for qualification. Review support bundles before sharing. Linux prerequisites remain in [Troubleshooting](/ProhibitedTV/LaserAnalysisAI/wiki/Troubleshooting#linux-v091-on-ubuntu-2404). Provider contribution permissions and willing-researcher acceptance remain separate work under [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41).
+Use the bundled practice demo and [first-user field check](/ProhibitedTV/LaserAnalysisAI/wiki/First-User-Check). No personal footage is needed. Review support exports before sharing. Provider contribution permission and willing-researcher acceptance remain separate work under [#41](https://github.com/ProhibitedTV/LaserAnalysisAI/issues/41).
 
 ## Earlier qualification
+
+- v0.9.4 remains an **unpublished qualification draft**. Automated builds and hashes passed, but its exact frozen Windows CLI reproduced an original-image overwrite during blinded export. PR #84 corrected that gap; the tag and artifacts are retained for diagnosis. Use v0.9.5.
+- [v0.9.3](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.3) is a previous public release with saved-experiment recovery fixes. Its Windows walkthrough remained unverified.
 
 - v0.9.2 remains a [previous public release](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.2), with guarded task completion and stricter smoke checks. Its exact Windows package opened a window, but both capture attempts timed out. [Tagged qualification](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/42508250654)
 - v0.9.1 remains a [previous public release](https://github.com/ProhibitedTV/LaserAnalysisAI/releases/tag/v0.9.1). Its [tagged run](https://github.com/ProhibitedTV/LaserAnalysisAI/actions/runs/41769118912) passed all four packages, and it was published with the same disclosed walkthrough gap.
@@ -32,4 +43,4 @@ Use the bundled practice demo and the [first-user field check](/ProhibitedTV/Las
 
 ## Future releases
 
-Tag builds must match the application version and exact source commit, and stage a draft rather than publishing automatically. Qualify the actual draft assets before promotion; rebuilding after acceptance requires requalification. Record Python/CI, headless packaging, interactive and volunteer results separately. Follow the [maintainer release procedure](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/release_qualification.md).
+Tag builds must match the application version and exact source commit, and stage a draft. Qualify the actual draft assets before promotion; rebuilding requires requalification. Keep automated, interactive and volunteer results distinct. Follow the [maintainer release procedure](https://github.com/ProhibitedTV/LaserAnalysisAI/blob/main/docs/release_qualification.md).
